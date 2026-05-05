@@ -1,0 +1,119 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-05-06",
+  "pips": [
+    {
+      "id": "prysm-io-device-pip",
+      "title": "PRYSM iO Device PIP",
+      "url": "https://cdn.jsdelivr.net/gh/dcuthill/pdaio-content@main/pips/Prysm-iO-PIP.pdf"
+    },
+    {
+      "id": "lifepak-prime",
+      "title": "LifePak Prime",
+      "url": "https://cdn.jsdelivr.net/gh/dcuthill/pdaio-content@main/pips/lifepak-prime-au-pip.pdf"
+    },
+    {
+      "id": "lifepak",
+      "title": "LifePak",
+      "url": "https://cdn.jsdelivr.net/gh/dcuthill/pdaio-content@main/pips/lifepak-au-pip.pdf"
+    },
+    {
+      "id": "age-loc-y-span",
+      "title": "ageLOC Y-Span",
+      "url": "https://cdn.jsdelivr.net/gh/dcuthill/pdaio-content@main/pips/ageLOCYSpanDistributorPIP.pdf"
+    },
+    {
+      "id": "mynd360-mindfull",
+      "title": "MYND360 Mindfull",
+      "url": "https://cdn.jsdelivr.net/gh/dcuthill/pdaio-content@main/pips/MYNuDay360-mindfull-pip.pdf"
+    },
+    {
+      "id": "pharmanex-eye-formula",
+      "title": "Pharmanex Eye Formula",
+      "url": "https://cdn.jsdelivr.net/gh/dcuthill/pdaio-content@main/pips/EyeFormulaPIP.pdf"
+    },
+    {
+      "id": "pharmanex-g3",
+      "title": "Pharmanex G3",
+      "url": "https://cdn.jsdelivr.net/gh/dcuthill/pdaio-content@main/pips/G3PIP.pdf"
+    },
+    {
+      "id": "beauty-focus-collagen",
+      "title": "Beauty Focus Collagen+",
+      "url": "https://cdn.jsdelivr.net/gh/dcuthill/pdaio-content@main/pips/beautyfocuscollagen-pip.pdf"
+    }
+  ],
+  "assets": [
+    {
+      "id": "prysm-io-kits",
+      "title": "PRYSM iO Kits",
+      "url": "https://cdn.jsdelivr.net/gh/dcuthill/pdaio-content@main/assets/Prysm%20iO%20Kits.pdf"
+    },
+    {
+      "id": "prysm-certified-products",
+      "title": "PRYSM iO Certified Products",
+      "url": "https://cdn.jsdelivr.net/gh/dcuthill/pdaio-content@main/assets/Prysm%20iO%20Certified%20Products.pdf"
+    },
+    {
+      "id": "ordering-guide",
+      "title": "Ordering Guide",
+      "url": "https://cdn.jsdelivr.net/gh/dcuthill/pdaio-content@main/assets/ordering-guide.pdf"
+    }
+  ],
+  "mediaLinks": [
+    {
+      "id": "improve-score",
+      "title": "Boards: How to improve your Score",
+      "url": "https://boards.com/a/8vB0D.DyG5kt",
+      "localFilename": "improve-score.mp4"
+    },
+    {
+      "id": "healthy-ageing",
+      "title": "Boards: Healthy Ageing",
+      "url": "https://boards.com/a/8vB0D.Ue16t2",
+      "localFilename": "healthy-ageing.mp4"
+    },
+    {
+      "id": "benefits-of-antioxidants",
+      "title": "Boards: Benefits of Antioxidants",
+      "url": "https://boards.com/a/8vB0D.Z6APeB",
+      "localFilename": "benefits-of-antioxidants.mp4"
+    },
+    {
+      "id": "boards-y-span",
+      "title": "Boards: Y-Span",
+      "url": "https://boards.com/a/Mqq2oa.fJ8km7",
+      "localFilename": "y-span.mhtml"
+    },
+    {
+      "id": "boards-lifepak",
+      "title": "Boards: LifePak",
+      "url": "https://boards.com/a/Mqq2oa.GHJyMG",
+      "localFilename": "lifepak.mhtml"
+    },
+    {
+      "id": "boards-mynuday-mindfull",
+      "title": "Boards: MyNuDay Mind Full",
+      "url": "https://boards.com/a/Mqq2oa.hBIMFE",
+      "localFilename": "mynuday-mindfull.mhtml"
+    },
+    {
+      "id": "boards-collagen-plus",
+      "title": "Boards: Collagen+",
+      "url": "https://boards.com/a/Mqq2oa.PMgzwi",
+      "localFilename": "collagen-plus.mhtml"
+    },
+    {
+      "id": "boards-g3-video",
+      "title": "Boards: G3 Video",
+      "url": "https://boards.com/a/8vB0D.9n05P6",
+      "localFilename": "g3-video.mp4"
+    },
+    {
+      "id": "boards-g3-video2",
+      "title": "Boards: G3 Video2",
+      "url": "https://boards.com/a/8vB0D.tE9n5k",
+      "localFilename": "g3-video2.mp4"
+    }
+  ]
+}
